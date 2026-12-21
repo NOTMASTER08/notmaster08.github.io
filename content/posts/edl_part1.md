@@ -4,7 +4,7 @@ date: 2026-12-21
 summary: "AKA How I tortured myself for 3 weeks straight just to get scuffed binary loading to work"
 ---
 # Disclamer
-LLMs were used extensively for reverse engineering, and to a lesser extent for coughing up "documentation" for proprietary MMIO and debugging.
+LLMs were used extensively for reverse engineering, and to a lesser extent for coughing up "documentation" for proprietary MMIO and debugging. All code and the blogpost itself are written by yours truly.
 # Idea
 Several weeks ago, i stumbled on a series of wonderful blogposts by Aleph Security on exploiting EDL in old qualcomm-based phones[^1]<sup>,</sup>[^2]<sup>,</sup>[^3]<sup>,</sup>[^4]<sup>,</sup>[^5] (Recommended reading before continuing with this blogpost).
 
@@ -130,7 +130,7 @@ After i finally figured all of that out, i went ahead and finished up the loadin
 
 # What next?
 
-Now that i have my scuffed first stage loader done, and i can laod arbitrarily big binaries into memory, my next step is to get back to the initial goal of getting proper debugging output out of zig(proper stack traces and symbols with DWARF, proper VBAR, implement a debugger similar to firehorse's, maybe even extract DWARF data out of IDA so i can get stack traces when debugging the boot chain).
+Now that i have my scuffed first stage loader done, and i can load arbitrarily big binaries into memory, my next step is to get back to the initial goal of getting proper debugging output out of zig(proper stack traces and symbols with DWARF, proper VBAR, implement a debugger similar to firehorse's, maybe even extract DWARF data out of IDA so i can get stack traces when debugging the boot chain).
 
 [^1]: https://alephsecurity.com/2018/01/22/qualcomm-edl-1
 [^2]: https://alephsecurity.com/2018/01/22/qualcomm-edl-2
